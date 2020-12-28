@@ -52,3 +52,17 @@ After you've built your spawn island, you can put it in the `structures` folder 
 Be sure to name your file `spawn-island.nbt`, or else it won't work.
 
 ## Parkour schematics
+
+Parkour schematics also have a `special block` - this time it's **RED WOOL**. This red wool indicates that the player has completed the schematic, and thus gets awarded 5 points. Be sure to put these red wool blocks at the end of your schematics.
+
+**Example image**
+
+![](https://i.imgur.com/L5m7hgO.png)
+
+***
+
+**Putting it in the folder**
+
+Adding parkour schematics is easier than changing your spawn island. Simply drag your structure in the folder and name it `parkour-***.nbt` with the stars replaced as a number (so for example: `parkour-2.nbt`, `parkour-69`, etc.). The number doesn't matter, as long as it's different from the rest of the schematics.
+
+![](https://i.imgur.com/V5UbtDs.png)
