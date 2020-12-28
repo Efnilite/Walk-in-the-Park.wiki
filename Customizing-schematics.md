@@ -1,6 +1,6 @@
-**Customizing schematics**
-- Spawn island
-- Parkour schematics
+**Contents**
+- [Spawn island](https://github.com/Efnilite/Walk-in-the-Park/wiki/Customizing-schematics#Spawn-island)
+- [Parkour schematics](https://github.com/Efnilite/Walk-in-the-Park/wiki/Customizing-schematics#Parkour-schematics)
 
 
 ## Spawn island
