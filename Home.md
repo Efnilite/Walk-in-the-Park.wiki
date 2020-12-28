@@ -1,3 +1,8 @@
 Welcome to the Walk in the Park wiki!
 
-The API in this plugin is pretty easy to use. Everything that you would want to use can be read in the javadocs
+The API in this plugin is pretty easy to use. Everything that you would want to use can be read in the javadocs [here](https://efnilite.github.io/Walk-in-the-Park/javadocs/). If you have any questions, please join the Discord [here](https://discord.gg/AfRMf9C24y)
+
+
+**Contents**
+
+- [Customizing your schematic]()
