@@ -5,4 +5,4 @@ The API in this plugin is pretty easy to use. Everything that you would want to 
 
 **Contents**
 
-- [Customizing your schematic]()
+- [Customizing schematics]()
