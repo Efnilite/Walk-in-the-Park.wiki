@@ -11,3 +11,5 @@
 \- Block lead | `witp_lead` or `witp_blocklead` | return's the block lead of the player
 
 \- Style | `witp_style` | returns the player's current style
+
+\- Time preference | `witp_time_pref` or `witp_time_preference` | the prefered time of the player (day, noon, night, midnight, etc.)
