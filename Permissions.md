@@ -19,3 +19,5 @@
 \- `witp.special` - Perm for changing special blocks
 
 \- `witp.structures` - Perm for changing special blocks
+
+\- `witp.gamemode` - Perm for changing gamemode
