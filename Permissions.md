@@ -1,0 +1,21 @@
+### Permissions
+
+\- `witp.leaderboard` - Perm for seeing the leaderboard
+
+\- `witp.style` - Perm for changing style
+
+\- `witp.lead` - Perm for changing lead
+
+\- `witp.time` - Perm for changing time
+
+\- `witp.difficulty` - Perm for changing difficulty
+
+\- `witp.particles` - Perm for changing particles/sounds
+
+\- `witp.scoreboard` - Perm for changing the scoreboard
+
+\- `witp.fall` - Perm for changing the fall message
+
+\- `witp.special` - Perm for changing special blocks
+
+\- `witp.structures` - Perm for changing special blocks
