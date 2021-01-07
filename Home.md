@@ -9,3 +9,4 @@ The API in this plugin is pretty easy to use. Everything that you would want to 
 
 - [Customizing schematics](https://github.com/Efnilite/Walk-in-the-Park/wiki/Customizing-schematics)
 - [Placeholders](https://github.com/Efnilite/Walk-in-the-Park/wiki/Placeholders)
+- [Permissions](https://github.com/Efnilite/Walk-in-the-Park/wiki/Permissions)
