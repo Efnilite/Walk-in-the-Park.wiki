@@ -14,6 +14,10 @@
 
 \- Time preference | `witp_time_pref` or `witp_time_preference` | the prefered time of the player (day, noon, night, midnight, etc.)
 
-\- Score leader | `witp_leader` or `witp_rank_one` or `record_player` | returns the player with the highest recorded score on this server
+\- Score leader | `witp_leader` or `record_player` | returns the player with the highest recorded score on this server
 
-\- Record score | `witp_record` or `witp_rank_one_score` or `witp_record_score` or `witp_leader_score` | returns the highest recorded score on this server
+\- Record score | `witp_record` or `witp_record_score` or `witp_leader_score` | returns the highest recorded score on this server
+
+\- Infinite rank score | `witp_score_rank_1` or `witp_score_rank_2` or `witp_score_rank_40` or `witp_score_rank_300` | returns the score at the specified rank
+
+\- Infinite rank player | `witp_player_rank_1` or `witp_player_rank_2` or `witp_player_rank_40` or `witp_player_rank_300` | returns the player at the specified rank
