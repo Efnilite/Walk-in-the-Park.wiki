@@ -7,7 +7,7 @@
 
 **Building your spawn island**
 
-Customizing your spawn island isn't hard. There are no limit restrictions (besides that of the structure block, which is 32x32x32).
+Customizing your spawn island isn't hard. There are no limit restrictions (besides that of the structure block, which is 64x64x64).
 In a spawn island schematic, there are 2 important things: where the player spawns and where the parkour begins. This are indicated using special blocks. By default, these blocks are a diamond block for players and an emerald block for the parkour begin. This means that the player will spawn at where the diamond block is located. Don't worry, these `special blocks` will be deleted once the schematic has been pasted.
 
 ![](https://i.imgur.com/3Ep7vd9.png)
