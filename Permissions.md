@@ -2,6 +2,8 @@
 
 \- `witp.leaderboard` - Perm for seeing the leaderboard
 
+\- `witp.reload` - Perm for reloading the files/migrating to MySQL
+
 \- `witp.style` - Perm for changing style
 
 \- `witp.lead` - Perm for changing lead
