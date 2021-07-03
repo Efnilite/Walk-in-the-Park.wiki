@@ -21,3 +21,5 @@
 \- Infinite rank score | `witp_score_rank_1` or `witp_score_rank_2` or `witp_score_rank_40` or `witp_score_rank_300` | returns the score at the specified rank
 
 \- Infinite rank player | `witp_player_rank_1` or `witp_player_rank_2` or `witp_player_rank_40` or `witp_player_rank_300` | returns the player at the specified rank
+
+\- Infinite rank time | `witp_time_rank_1` or `witp_time_rank_2` or `witp_time_rank_40` or `witp_time_rank_300` | returns the time of the highscore at the specified rank
