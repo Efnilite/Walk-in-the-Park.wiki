@@ -6,4 +6,6 @@ This plugin **is not required**, but it is useful if you don't want to get playe
 
 To install it, all you have to do is drag it in your plugins folder.
 
+### This only works from version 2.4d, so please update if you haven't.
+
 Download link: **[here](https://efnilite.github.io/efnilite.dev/witp/WVoidGen.jar)**
