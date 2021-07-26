@@ -1,5 +1,7 @@
 ### Permissions
 
+\- `witp.join` - Perm for joining the game (if permissions are enabled in the config)
+
 \- `witp.leaderboard` - Perm for seeing the leaderboard
 
 \- `witp.reload` - Perm for reloading the files/migrating to MySQL
