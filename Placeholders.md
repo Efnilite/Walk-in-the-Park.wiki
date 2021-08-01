@@ -4,6 +4,8 @@
 
 \- Score | `witp_score` or `witp_current_score` | returns the player's current score
 
+\- Score | `witp_scoreboard` | returns `true` if the player's scoreboard is enabled, `false` if disabled
+
 \- Time | `witp_time` or `witp_current_time` | returns the player's current time
 
 \- Version | `witp_ver` or `witp_version` | returns the plugin's version
