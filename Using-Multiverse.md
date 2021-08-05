@@ -1,6 +1,6 @@
 ## Running Multiverse with WITP
 
-### If you're already running [VoidGen](https://www.spigotmc.org/resources/voidgen.25391/) (the plugin), you don't have to follow these steps. (since version 2.4e)
+If you're already running [VoidGen](https://www.spigotmc.org/resources/voidgen.25391/) (the plugin), you don't have to follow these steps. (since version 2.4e)
 
 If you want the optimal experience using Multiverse with WITP, you need to install `WVoidGen`. 
 This small plugin (4kb) is used to create void worlds if you are running Multiverse with WITP. 
