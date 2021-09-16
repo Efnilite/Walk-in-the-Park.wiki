@@ -14,6 +14,10 @@
 
 \- Style | `witp_style` | returns the player's current style
 
+\- Difficulty | `witp_difficulty` | returns the player's total difficulty (a number from 0 to 1)
+
+\- Difficulty string | `witp_difficulty_string` | the player's difficulty as a word (easy, medium, hard, very hard or unknown)
+
 \- Time preference | `witp_time_pref` or `witp_time_preference` | the prefered time of the player (day, noon, night, midnight, etc.)
 
 \- Score leader | `witp_leader` or `witp_record_player` | returns the player with the highest recorded score on this server
