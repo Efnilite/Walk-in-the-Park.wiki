@@ -7,7 +7,7 @@
 
 **Building your spawn island**
 
-Customizing your spawn island isn't hard. There are no limit restrictions (besides that of the structure block, which is 64x64x64).
+Customizing your spawn island isn't hard. There are no limit restrictions.
 In a spawn island schematic, there are 2 important things: where the player spawns and where the parkour begins. This are indicated using special blocks. By default, these blocks are a diamond block for players and an emerald block for the parkour begin. This means that the player will spawn at where the diamond block is located. Don't worry, these `special blocks` will be deleted once the schematic has been pasted.
 
 ![](https://i.imgur.com/3Ep7vd9.png)
@@ -43,13 +43,9 @@ Another important thing is the `heading` under the parkour section. You're gonna
 
 **Putting it in the folder**
 
-After you've built your spawn island, you can put it in the `structures` folder in the WITP plugin folder.
+After you've built your spawn island and save it, **rename the file to `spawn-island.nbt`**, delete the old spawn island, and you're done!
 
-![](https://i.imgur.com/aZtGDvq.png)
-
-![](https://i.imgur.com/qDEeBV2.png)
-
-Be sure to name your file `spawn-island.nbt`, or else it won't work.
+Be sure to reload the plugin (`/witp reload`) once you've added all your schematics!
 
 ## Parkour schematics
 
@@ -59,10 +55,10 @@ Parkour schematics also have 2 `special blocks` - this time it's **RED WOOL** an
 
 ![](https://i.imgur.com/UWMc6wq.png)
 
-***
-
 **Putting it in the folder**
 
-Adding parkour schematics is easier than changing your spawn island. Simply drag your structure in the folder and name it `parkour-***.nbt` with the stars replaced as a number (so for example: `parkour-2.nbt`, `parkour-69`, etc.). The number doesn't matter, as long as it's different from the rest of the schematics.
+After saving, you don't have to do anything except for 1 thing, besides change the random number (if you want).
 
-![](https://i.imgur.com/V5UbtDs.png)
+### You have to add your schematic to `schematics.yml`! Explanation is provided in the file.
+
+Be sure to reload the plugin (`/witp reload`) once you've added all your schematics!
