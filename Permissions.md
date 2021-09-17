@@ -4,6 +4,8 @@
 
 \- `witp.leaderboard` - Perm for seeing the leaderboard
 
+\- `witp.schematic` - Perm for creating new schematics
+
 \- `witp.reload` - Perm for reloading the files/migrating to MySQL
 
 \- `witp.style` - Perm for changing style
