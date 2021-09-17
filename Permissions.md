@@ -26,6 +26,6 @@
 
 \- `witp.special` - Perm for changing special blocks
 
-\- `witp.structures` - Perm for changing special blocks
+\- `witp.structures` - Perm for changing whether schematics (used to be structures) are used
 
 \- `witp.gamemode` - Perm for changing gamemode
