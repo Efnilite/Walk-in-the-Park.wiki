@@ -43,6 +43,8 @@ Another important thing is the `heading` under the parkour section. You're gonna
 
 **Putting it in the folder**
 
+### Use `/witp schematic` to select and save the file!
+
 After you've built your spawn island and save it, **rename the file to `spawn-island.nbt`**, delete the old spawn island, and you're done!
 
 Be sure to reload the plugin (`/witp reload`) once you've added all your schematics!
@@ -57,8 +59,10 @@ Parkour schematics also have 2 `special blocks` - this time it's **RED WOOL** an
 
 **Putting it in the folder**
 
+### Use `/witp schematic` to select and save the file!
+
 After saving, you don't have to do anything except for 1 thing, besides change the random number (if you want).
 
-### You have to add your schematic to `schematics.yml`! Explanation is provided in the file.
+**You have to add your schematic to `schematics.yml`! Explanation is provided in the file.**
 
 Be sure to reload the plugin (`/witp reload`) once you've added all your schematics!
