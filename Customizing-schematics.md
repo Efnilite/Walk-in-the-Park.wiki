@@ -51,7 +51,7 @@ Be sure to reload the plugin (`/witp reload`) once you've added all your schemat
 
 ## Parkour schematics
 
-Parkour schematics also have 2 `special blocks` - this time it's **RED WOOL** and **LIME WOOL**. This red wool indicates that the player has completed the schematic, and thus gets awarded 5 points. Be sure to put these red wool blocks at the end of your schematics. A lime wool block is the start of the schematic. This block is used to get where the schematic should be pasted. 
+Parkour schematics also have 2 `special blocks` - this time it's **RED WOOL** and **LIME WOOL**. This red wool indicates that the player has completed the schematic, and thus gets awarded 10 points. Be sure to put these red wool blocks at the end of your schematics. A lime wool block is the start of the schematic. This block is used to get where the schematic should be pasted. 
 
 **Example image**
 
