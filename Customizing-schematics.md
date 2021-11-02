@@ -8,7 +8,7 @@
 **Building your spawn island**
 
 Customizing your spawn island isn't hard. There are no limit restrictions.
-In a spawn island schematic, there are 2 important things: where the player spawns and where the parkour begins. This are indicated using special blocks. By default, these blocks are a diamond block for players and an emerald block for the parkour begin. This means that the player will spawn at where the diamond block is located. Don't worry, these `special blocks` will be deleted once the schematic has been pasted.
+In a spawn island schematic, there are 2 important things: where the player spawns and where the parkour begins. This are indicated using special blocks. By default, these blocks are a diamond block for players and an emerald block for the parkour begin. This means that the player will spawn at where the diamond block is located. Don't worry, these special blocks will be deleted once the schematic has been pasted.
 
 ![](https://i.imgur.com/3Ep7vd9.png)
 
@@ -51,7 +51,9 @@ Be sure to reload the plugin (`/witp reload`) once you've added all your schemat
 
 ## Parkour schematics
 
-Parkour schematics also have 2 `special blocks` - this time it's **RED WOOL** and **LIME WOOL**. This red wool indicates that the player has completed the schematic, and thus gets awarded 10 points. Be sure to put these red wool blocks at the end of your schematics. A lime wool block is the start of the schematic. This block is used to get where the schematic should be pasted. 
+Parkour schematics also have 2 special blocks - this time it's **`RED WOOL`** and **`LIME WOOL`**. This red wool indicates that the player has completed the schematic, and thus gets awarded 10 points. Be sure to put these red wool blocks at the end of your schematics. A lime wool block is the start of the schematic. This block is used to get where the schematic should be pasted. 
+
+Currently, the pasting system only works properly if you build your schematics in the **`NORTH`** direction. This means when you go to the lime wool block, and look at the red wool block, the direction should be north.
 
 **Example image**
 
