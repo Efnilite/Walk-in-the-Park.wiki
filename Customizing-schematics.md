@@ -45,7 +45,7 @@ Another important thing is the `heading` under the parkour section. You're gonna
 
 ### Use `/witp schematic` to select and save the file!
 
-After you've built your spawn island and save it, **rename the file to `spawn-island.nbt`**, delete the old spawn island, and you're done!
+After you've built your spawn island and save it, **rename the file to `spawn-island.witp`**, delete the old spawn island, and you're done!
 
 Be sure to reload the plugin (`/witp reload`) once you've added all your schematics!
 
