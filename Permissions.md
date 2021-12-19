@@ -14,6 +14,8 @@
 
 \- `witp.time` - Perm for changing time
 
+\- `witp.difficulty` - Perm for opening the difficulty menu
+
 \- `witp.schematic-difficulty` - Perm for changing schematic difficulty
 
 \- `witp.adaptive-difficulty` - Perm for changing adaptive difficulty
