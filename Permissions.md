@@ -16,7 +16,7 @@
 
 \- `witp.schematic-difficulty` - Perm for changing schematic difficulty
 
-\- `witp.difficulty-switch` - Perm for changing adaptive difficulty
+\- `witp.adaptive-difficulty` - Perm for changing adaptive difficulty
 
 \- `witp.particles` - Perm for changing particles/sounds
 
