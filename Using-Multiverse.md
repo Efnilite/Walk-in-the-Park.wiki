@@ -10,4 +10,4 @@ To install it, all you have to do is drag it in your plugins folder.
 
 **This only works since version 2.4d, so please update if you haven't.**
 
-Download link: **[here](https://efnilite.github.io/efnilite.dev/witp/WVoidGen.jar)**
+Download link: **[here](https://efnilite.github.io/efnilite.dev/files/witp/WVoidGen.jar)**
