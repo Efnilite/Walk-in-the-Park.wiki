@@ -5,6 +5,8 @@ Infinite Parkour+ is a paid addon for the plugin Infinite Parkour, which adds an
 
 These new gamemodes will have their own leaderboard so players can compete and perfect their scores between gamemodes.
 
+![](https://i.imgur.com/N7Cpbkx.png)
+
 ## Features
 - **6 new Singleplayer Modes** (view the full list below)
 - **2 new Multiplayer Modes** (view the full list below)
@@ -22,6 +24,8 @@ These new gamemodes will have their own leaderboard so players can compete and p
 - **Speed Jump** / Jump from platform to platform while you become faster and faster! (**[video here](https://youtu.be/7f3nbMdpTiM)**)
 - **Time Trial** / Get a score of 100 as fast as you can! (**[video here](https://youtu.be/6qORYTD48EA)**)
 
+![](https://i.imgur.com/SmP7l86.png)
+
 --- 
 
 ### Multiplayer Modes
@@ -36,6 +40,10 @@ These new gamemodes will have their own leaderboard so players can compete and p
 - There are also private lobbies: these have a 6-digit code which players can use to join private lobbies to play with friends. If enabled, you can also invite players using a command.
 - You can create your own lobbies, anytime you like, and pick a specific gamemode to play. You can customize the settings of this gamemode, and what players can and can't do.
 
+![](https://i.imgur.com/cyFEAJ7.png)
+![](https://i.imgur.com/3N2ywOv.png)
+![](https://i.imgur.com/4UtVuAO.png)
+
 ---
 
 ### Lobby Parkour
@@ -48,6 +56,8 @@ You can now set up an area in any world for players to play parkour in! You can 
 
 Styles which follow the same pattern of blocks all the time. You can customize these, and they work alongside regular styles. You'll be provided with 15 preset incremental styles.
 
+![](https://i.imgur.com/eeW3hYg.png)
+![](https://i.imgur.com/Y6NPW04.png)
 
 ## Stay up-to-date!
 
