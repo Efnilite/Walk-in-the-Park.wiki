@@ -40,6 +40,7 @@ These new gamemodes will have their own leaderboard so players can compete and p
 - There are also private lobbies: these have a 6-digit code which players can use to join private lobbies to play with friends. If enabled, you can also invite players using a command.
 - You can create your own lobbies, anytime you like, and pick a specific gamemode to play. You can customize the settings of this gamemode, and what players can and can't do.
 
+![](https://i.imgur.com/sZUQOYI.png)
 ![](https://i.imgur.com/cyFEAJ7.png)
 ![](https://i.imgur.com/3N2ywOv.png)
 ![](https://i.imgur.com/4UtVuAO.png)
