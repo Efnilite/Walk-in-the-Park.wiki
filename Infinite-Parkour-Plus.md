@@ -1,13 +1,11 @@
 ![](https://i.imgur.com/4Y9o7tx.png)
 
-### What is it?
+## What is it?
 Infinite Parkour+ is a paid addon for the plugin Infinite Parkour, which adds an **enormous amount of new features** ✨ These features focus on making everything a lot more fun and will make the experience a lot nicer for your players. It will release this summer. To be notified of when it is released, be sure to **[join the Discord](https://discord.gg/wRpSWHx)** or subscribe to **[my YouTube channel](https://www.youtube.com/channel/UCDvitzaoolSvkYH-wmUxOHQ/videos)** to receive update videos.
 
 These new gamemodes will have their own leaderboard so players can compete and perfect their scores between gamemodes.
 
----
-
-### Features
+## Features
 - **6 new Singleplayer Modes** (view the full list below)
 - **2 new Multiplayer Modes** (view the full list below)
 - **Introducing: Lobbies**
@@ -50,8 +48,7 @@ You can now set up an area in any world for players to play parkour in! You can 
 
 Styles which follow the same pattern of blocks all the time. You can customize these, and they work alongside regular styles. You'll be provided with 15 preset incremental styles.
 
----
 
-### Stay up-to-date!
+## Stay up-to-date!
 
-To be notified of updates and the release, be sure to **[join the Discord](https://discord.gg/wRpSWHx)** or subscribe to **[my YouTube channel](https://www.youtube.com/channel/UCDvitzaoolSvkYH-wmUxOHQ/videos)** to receive update videos!
+To be notified of updates and the release, be sure to **[join the Discord](https://discord.gg/wRpSWHx)** or subscribe to **[my YouTube channel](https://www.youtube.com/channel/UCDvitzaoolSvkYH-wmUxOHQ/videos)** to receive update videos! (please do or else I won't be able to pay rent this month lol)
