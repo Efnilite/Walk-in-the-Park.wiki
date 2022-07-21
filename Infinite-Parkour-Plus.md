@@ -18,7 +18,7 @@ These new gamemodes will have their own leaderboard so players can compete and p
 
 ### Singleplayer Modes
 - **Hourglass** / You can only stand on blocks for 1 second! (**[video here](https://youtu.be/SHutr-SDrvA)**)
-- **Practice** / Select any types of jump you want to practice!
+- **Practice** / Select any types of jump you want to practice! (**[video here](https://youtu.be/J87_rY5dbf4)**)
 - **Speed** / Go as fast as you can! (**[video here](https://youtu.be/7f3nbMdpTiM)**)
 - **Speed Jump** / Jump from platform to platform while you become faster and faster! (**[video here](https://youtu.be/7f3nbMdpTiM)**)
 - **Time Trial** / Get a score of 100 as fast as you can! (**[video here](https://youtu.be/6qORYTD48EA)**)
