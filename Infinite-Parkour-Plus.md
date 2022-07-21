@@ -17,7 +17,6 @@ These new gamemodes will have their own leaderboard so players can compete and p
 ---
 
 ### Singleplayer Modes
-- **Duel** / Duel 1-3 other players at the same time. The first person to 100 score wins!
 - **Hourglass** / You can only stand on blocks for 1 second! (**[video here](https://youtu.be/SHutr-SDrvA)**)
 - **Practice** / Select any types of jump you want to practice!
 - **Speed** / Go as fast as you can! (**[video here](https://youtu.be/7f3nbMdpTiM)**)
